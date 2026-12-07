@@ -1,0 +1,88 @@
+rest_type,count,avg_rating,avg_cost
+Quick Bites,3545,3.52,324.0
+Casual Dining,2130,3.68,756.0
+Delivery,554,3.56,465.0
+Cafe,495,3.75,614.0
+Dessert Parlor,455,3.82,332.0
+"Takeaway, Delivery",435,3.51,404.0
+Bakery,195,3.6,376.0
+Beverage Shop,179,3.62,243.0
+"Casual Dining, Bar",148,3.95,1157.0
+Food Court,141,3.41,460.0
+Bar,85,3.72,1282.0
+Sweet Shop,83,3.6,260.0
+Fine Dining,81,4.12,2774.0
+"Beverage Shop, Quick Bites",80,3.71,291.0
+Lounge,63,3.84,1748.0
+"Bar, Casual Dining",55,4.09,1359.0
+Kiosk,51,3.56,256.0
+Mess,50,3.5,262.0
+"Bakery, Quick Bites",49,3.36,394.0
+"Sweet Shop, Quick Bites",48,3.54,257.0
+Pub,47,3.95,1269.0
+"Casual Dining, Cafe",38,4.22,913.0
+"Pub, Casual Dining",34,4.07,1279.0
+"Bakery, Dessert Parlor",29,3.61,347.0
+"Beverage Shop, Dessert Parlor",29,3.78,371.0
+"Dessert Parlor, Quick Bites",25,3.81,422.0
+"Cafe, Casual Dining",25,4.05,846.0
+Takeaway,23,3.42,317.0
+"Quick Bites, Sweet Shop",20,3.57,228.0
+Food Truck,20,3.55,290.0
+"Food Court, Quick Bites",20,3.47,420.0
+"Quick Bites, Beverage Shop",19,3.59,329.0
+"Dessert Parlor, Cafe",19,4.03,576.0
+"Dessert Parlor, Beverage Shop",19,3.86,247.0
+"Casual Dining, Pub",18,4.09,1289.0
+"Microbrewery, Casual Dining",17,4.37,1612.0
+"Cafe, Dessert Parlor",16,4.04,613.0
+"Cafe, Bakery",16,3.91,569.0
+"Cafe, Quick Bites",15,3.71,503.0
+"Dessert Parlor, Bakery",12,3.69,404.0
+"Bakery, Cafe",11,3.88,573.0
+"Quick Bites, Dessert Parlor",10,3.68,415.0
+"Quick Bites, Cafe",9,3.48,483.0
+"Fine Dining, Bar",9,4.24,2744.0
+"Pub, Microbrewery",8,4.45,1800.0
+"Microbrewery, Pub",8,4.49,1725.0
+"Quick Bites, Bakery",7,3.73,350.0
+"Lounge, Casual Dining",7,4.14,1871.0
+"Casual Dining, Microbrewery",6,4.25,1467.0
+"Quick Bites, Food Court",6,3.25,475.0
+Microbrewery,5,4.52,1600.0
+"Lounge, Bar",5,3.98,1860.0
+Club,5,4.02,1940.0
+Dhaba,5,3.32,350.0
+"Food Court, Dessert Parlor",4,3.5,288.0
+Confectionery,3,3.6,767.0
+"Casual Dining, Lounge",3,3.77,1233.0
+"Pub, Bar",3,4.0,1133.0
+"Beverage Shop, Cafe",3,3.57,467.0
+"Dessert Parlor, Sweet Shop",3,3.47,217.0
+"Pub, Cafe",2,4.55,1250.0
+"Food Court, Casual Dining",2,3.0,550.0
+"Bar, Lounge",2,4.1,2450.0
+"Food Court, Beverage Shop",2,3.5,200.0
+"Bakery, Food Court",2,3.1,500.0
+"Quick Bites, Meat Shop",2,3.7,375.0
+"Bakery, Beverage Shop",1,3.2,250.0
+"Fine Dining, Lounge",1,4.4,3000.0
+"Cafe, Lounge",1,4.4,1000.0
+"Microbrewery, Lounge",1,4.2,1700.0
+"Dessert Parlor, Kiosk",1,2.9,200.0
+"Casual Dining, Quick Bites",1,3.5,300.0
+"Casual Dining, Sweet Shop",1,3.6,400.0
+Bhojanalya,1,3.2,300.0
+"Bar, Pub",1,4.6,850.0
+"Quick Bites, Mess",1,3.5,400.0
+"Casual Dining, Irani Cafee",1,4.4,1300.0
+"Cafe, Food Court",1,3.9,700.0
+"Quick Bites, Kiosk",1,3.3,300.0
+"Lounge, Cafe",1,3.9,1600.0
+"Cafe, Bar",1,4.1,1200.0
+"Club, Casual Dining",1,4.0,2400.0
+"Dessert Parlor, Food Court",1,3.7,100.0
+"Lounge, Microbrewery",1,3.8,2000.0
+"Fine Dining, Microbrewery",1,4.3,3000.0
+"Bar, Quick Bites",1,4.0,2000.0
+"Microbrewery, Bar",1,4.4,1200.0
